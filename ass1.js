@@ -111,7 +111,14 @@ q11(a, b, c, d, e);
 
 
 
-//q12 m5dnash el promise
+//q12 
+function wait() {
+  return new Promise(resolve => {
+    setTimeout(() => {
+      resolve('Success');
+    }, 3000);
+  });
+}
 
 
 
@@ -121,19 +128,30 @@ console.log(q13.find((num) => num > 6));
 
 
 
-//q14 ?? m5dnash el key
+//q14 
+let q14 = {name: "John", age: 30, };
+
+function getKeys(q14) {
+  return Object.keys(q14);
+}
+console.log(getKeys(q14));
 
 
+//q15 
+let q15 = "The quick brown fox";
 
-//q15 ?? m5dnash el split
-
+function getWords(q15) {
+  return q15.split(" ");
+}
+console.log(getWords(q15));
 
 
 
 //essay
 
 //q1
-// a5dna el for bs m5dnash el forEach w for of loop
+// foreach: its a array method that works only on Arrays It doesnt support break and continue or async/await
+//forof: a loop statement that works on any iterable
 
 
 
@@ -163,7 +181,10 @@ console.log(q13.find((num) => num > 6));
 
 
 
-//q4) m5dnash el try catch
+//q4) 
+//try: Runs code that might fail
+//catch: Runs code if try fails
+//Async tasks often fail so try/catch prevents unhandled promise rejections and leads to more reliable code with async/await
 
 
 
